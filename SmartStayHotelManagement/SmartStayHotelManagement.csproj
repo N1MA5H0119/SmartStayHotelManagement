@@ -9,17 +9,15 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Folder Include="Forms\Admin\" />
-    <Folder Include="Forms\Customer\" />
-    <Folder Include="Models\" />
-    <Folder Include="Data\" />
-    <Folder Include="Helpers\" />
-    <Folder Include="Services\" />
+    <PackageReference Include="BCrypt.Net-Next" Version="4.2.0" />
+    <PackageReference Include="MySql.Data" Version="26.10.0" />
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="BCrypt.Net-Next" Version="4.2.0" />
-    <PackageReference Include="MySql.Data" Version="26.10.0" />
+    <Folder Include="Forms\CustomerForms\" />
+    <Folder Include="Interfaces\" />
+    <Folder Include="Data\" />
+    <Folder Include="Resources\" />
   </ItemGroup>
 
 </Project>
