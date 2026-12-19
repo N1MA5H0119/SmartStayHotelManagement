@@ -1,9 +1,10 @@
-﻿using SmartStayHotelManagement.Forms.AdminForms;
+﻿using Krypton.Toolkit;
+using SmartStayHotelManagement.Forms.AdminForms;
 using SmartStayHotelManagement.Helpers;
 
 namespace SmartStayHotelManagement.Forms.Shared
 {
-    public partial class frmWelcome : Form
+    public partial class frmWelcome : KryptonForm
     {
         public frmWelcome()
         {
